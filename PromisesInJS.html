@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promises In JavaScript</title>
+</head>
+<body>
+    
+    <h2>Promises In JavaScript</h2>
+
+    <p id="RivalsHook"></p>
+
+        <script>
+
+            function myDisplayer(some) {
+
+                document.getElementById("RivalsHook").innerHTML = some;
+            
+            }
+
+                function sum(a,b) {
+
+                    var sum = a + b;
+
+                    myDisplayer(sum);
+
+                }
+
+                let myPromise = new Promise(function(myResolve, myReject) {
+
+                    let x = 0;
+
+                    if (x == 0) {
+
+                        myResolve("OK");
+
+                    } else {
+
+                        myReject("Error");
+
+                    }
+
+                });
+
+                function(value) { sum (5, 20); }, //code is succesful
+                function(error) { sum(error); } //code is unsuccesful
+
+            </script>
+
+</body>
+</html>
